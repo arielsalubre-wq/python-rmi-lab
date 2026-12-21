@@ -114,5 +114,4 @@ original project.
 
 ## Repository
 
-> GitHub: replace this line with your public repository URL after pushing,
-> e.g. `https://github.com/<your-username>/python-rmi-lab`.
+https://github.com/arielsalubre-wq/python-rmi-lab
