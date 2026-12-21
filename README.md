@@ -94,15 +94,13 @@ Exception in client sideFailed to locate the nameserver
 
 ## Screenshots
 
-Terminal captures from an actual local run, rendered as images:
+Server terminal:
 
-**Server terminal**
+![Server terminal](screenshots/SERVER%20STARTING.jpg)
 
-![Server terminal](screenshots/server_terminal.png)
+Client terminal:
 
-**Client terminal**
-
-![Client terminal](screenshots/client_terminal.png)
+![Client terminal](screenshots/CLIENT.jpg)
 
 ## Optional: run the registry separately
 
