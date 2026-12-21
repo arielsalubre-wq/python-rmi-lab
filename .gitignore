@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local run artifacts
+server_output.txt
+server_error.txt
+server.pid
