@@ -92,6 +92,18 @@ If the server is not running, the client mirrors the Java `catch` block:
 Exception in client sideFailed to locate the nameserver
 ```
 
+## Screenshots
+
+Terminal captures from an actual local run, rendered as images:
+
+**Server terminal**
+
+![Server terminal](screenshots/server_terminal.png)
+
+**Client terminal**
+
+![Client terminal](screenshots/client_terminal.png)
+
 ## Optional: run the registry separately
 
 Like Java's `rmiregistry`, the name server can run in its own terminal. The
